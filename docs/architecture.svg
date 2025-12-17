@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="100">
+  <!-- Placeholder SVG.
+       Replace this file with an exported SVG of the architecture diagram
+       from `architecture.drawio`. -->
+  <rect x="0" y="0" width="400" height="100" fill="#ffffff" stroke="#cccccc"/>
+  <text x="20" y="55" font-family="Arial" font-size="14" fill="#666666">
+    Architecture diagram placeholder (export from architecture.drawio)
+  </text>
+</svg>
+
+

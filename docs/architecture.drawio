@@ -1,0 +1,19 @@
+<!--
+Placeholder for the architecture diagram created with draw.io (or similar).
+
+Recommended structure:
+- Swimlanes for Ingestion, Storage, Analytics, API, Frontend.
+- Boxes for:
+  - Binance WebSocket
+  - Ingestion service (BinanceIngestionService)
+  - SQLite / ticks.db
+  - Analytics engine (compute_pair_analytics)
+  - FastAPI /api
+  - Dash dashboard
+  - Alert registry
+
+You can open this file in draw.io, replace the contents with a proper diagram,
+and then export PNG and SVG versions alongside it.
+-->
+
+
